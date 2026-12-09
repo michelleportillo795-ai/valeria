@@ -2,10 +2,7 @@ const express = require('express');
 
 const app = express();
 
-const port = process.env.Port || 3000;
-app.listen(Port, ()=>{
-    console.log('Servidor corriendo en puerto ${PORT}');
-})
+const PORT = process.env.PORT || 3000;
 
 app.get('/', (req, res) => {
     res.send('Hello World - valeria michelle portillo mena no.Control24040101');
